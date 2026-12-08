@@ -1,0 +1,13 @@
+{
+  "name": "react-hooks-purity-randomuuid-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction of missing react-hooks/purity diagnostics for crypto.randomUUID().",
+  "scripts": {
+    "reproduce": "node reproduce.cjs"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "eslint-plugin-react-hooks": "7.1.1"
+  }
+}
